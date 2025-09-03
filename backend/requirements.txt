@@ -1,0 +1,35 @@
+# Medical AI System Dependencies
+
+# Core FastAPI and async support
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+httpx==0.25.2
+python-multipart==0.0.6
+
+# Data validation and models
+pydantic==2.5.0
+python-dotenv==1.0.0
+
+# PDF generation
+reportlab==4.0.7
+
+# Logging and utilities
+python-dateutil==2.8.2
+
+# Development and testing (optional)
+pytest==7.4.3
+pytest-asyncio==0.21.1
+
+# CORS support
+starlette==0.27.0
+
+# Environment variables
+python-decouple==3.8
+
+# Optional: For enhanced logging
+coloredlogs==15.0
+
+# Optional: For API documentation
+swagger-ui-bundle==0.0.9
+
+# Note: You'll need to set up your PERPLEXITY_API_KEY in .env file
